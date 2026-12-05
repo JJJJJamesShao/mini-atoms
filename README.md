@@ -10,7 +10,7 @@
 
 _输入 "做一个数独游戏" → Agent 流水线自动生成 → 输入 "把背景改成深蓝色" → 基于现有代码增量修改_
 
-📹 [完整录屏演示 (demo.mov)](docs/demo.mov)
+📹 [下载完整录屏（MOV，约 45 MB）](https://github.com/JJJJJamesShao/mini-atoms/raw/refs/heads/main/docs/demo.mov)
 
 ---
 

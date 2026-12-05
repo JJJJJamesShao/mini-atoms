@@ -366,19 +366,12 @@ describe("Heavy Load", () => {
 
 ### 4.2 手动压力测试
 
-终端执行：
-```bash
-# 连续 20 次生成
-for i in {1..20}; do
-  echo "{"input": "做一个数独游戏 $i"}" | curl -s -X POST https://mini-atoms-five.vercel.app/api/pipeline -d @- &
-done
-wait
-```
+在本地运行 `npm run dev`，登录后从浏览器 Network 面板记录一次向 `http://localhost:3000/api/pipeline` 发出的生成请求。保留本地会话，以不同的测试输入发起 20 次请求，记录每次响应中的流水线终态。
 
 ### 4.3 观察指标
 
 - [ ] 20 次请求全部成功（最终状态 done）
-- [ ] 无内存泄漏（Vercel 日志无 OOM）
+- [ ] 本地服务日志无 OOM，进程内存未持续增长
 - [ ] 响应时间 < 60s（LLM 调用 + 校验）
 - [ ] 前端 SSE 无断连
 
